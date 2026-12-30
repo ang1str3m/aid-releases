@@ -1,0 +1,11 @@
+{
+  "version": "0.21.0",
+  "notes": "- Обновление из программы. Когда выходит новая версия, вверху появляется строка со списком изменений и кнопкой «Обновить». Скачивать установщик вручную больше не нужно.\n- Перед установкой программа сохраняет правки и делает копию базы, потом закрывается и открывается уже новой.\n- Файл обновления ставится, только если его подпись верна.\n- Вкладка «Настройки → Обновления»: проверка вручную и отключение проверки при запуске.",
+  "pub_date": "2026-12-30T08:54:27Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/ang1str3m/aid-releases/releases/download/v0.21.0/AID_0.21.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMU9EN2g1d09hMXVKV0lsTW9BZThPemZ4NmdheWtuOU9SNUNyMDJSQmdWM3VNNm5jYzdjb21JVm8wZzNsVVJPV0QrdlRsVE4xSjBZaTkzYXA3cHFtRFVSNm9CTWN5NHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIwODY3CWZpbGU6QUlEXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCjdwdFgzYlFaU1NRVkZQMk1PN1pwVlhNZlVXL1J5Qk01c0Z4ejZIWUtGY0ZNVlM4OHkyeE02NnVxdXY5VFByNXBVeFZ2V1QwVHRneFZZU2hsY2hYWURnPT0K"
+    }
+  }
+}
