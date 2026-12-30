@@ -1,11 +1,11 @@
 {
-  "version": "0.21.0",
-  "notes": "- Обновление из программы. Когда выходит новая версия, вверху появляется строка со списком изменений и кнопкой «Обновить». Скачивать установщик вручную больше не нужно.\n- Перед установкой программа сохраняет правки и делает копию базы, потом закрывается и открывается уже новой.\n- Файл обновления ставится, только если его подпись верна.\n- Вкладка «Настройки → Обновления»: проверка вручную и отключение проверки при запуске.",
-  "pub_date": "2026-12-30T08:54:27Z",
+  "version": "0.22.0",
+  "notes": "- Ключ подписки выпускается для одного компьютера. Код компьютера показан в «Настройки → Подписка» и в окне ввода ключа.\n- Срок подписки программа считает сама, интернет для этого не нужен. Если дата на компьютере сбилась назад, программа об этом скажет.\n- Ранее введённые ключи продолжают работать.",
+  "pub_date": "2026-12-30T09:46:42Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/ang1str3m/aid-releases/releases/download/v0.21.0/AID_0.21.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMU9EN2g1d09hMXVKV0lsTW9BZThPemZ4NmdheWtuOU9SNUNyMDJSQmdWM3VNNm5jYzdjb21JVm8wZzNsVVJPV0QrdlRsVE4xSjBZaTkzYXA3cHFtRFVSNm9CTWN5NHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIwODY3CWZpbGU6QUlEXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCjdwdFgzYlFaU1NRVkZQMk1PN1pwVlhNZlVXL1J5Qk01c0Z4ejZIWUtGY0ZNVlM4OHkyeE02NnVxdXY5VFByNXBVeFZ2V1QwVHRneFZZU2hsY2hYWURnPT0K"
+      "url": "https://github.com/ang1str3m/aid-releases/releases/download/v0.22.0/AID_0.22.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMU9EN2g1d09hMXJ6YXV0YWFGdFduKzNib2xRNXNtM1UyQ0xjTjhPWUxvZUZsMlhRQ2U4RDVxUXNQYzVMdzg4ZnQrcXVYQ1M4MWp2RmNqWGlJeXRJZWRQcVRWQkZrVEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI0MDAyCWZpbGU6QUlEXzAuMjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMi4wCm1oNFlYVjY4c2JMM3loSDIraHdmT3Jxb0pSbGhGUTRiY3hZRlYxRHdjR25WaGJuQnRuK0NLNkg3bkVMUjNRZitJSkRmcDdIc1hWSzVtUXJEeTZJMUFnPT0K"
     }
   }
 }
